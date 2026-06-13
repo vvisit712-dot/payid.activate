@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>School Payment Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 400px;
+            margin: 50px auto;
+        }
+        input, button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Payment Demo Project</h2>
+
+    <form>
+        <input type="text" placeholder="Student Name">
+        <input type="email" placeholder="Email Address">
+        <input type="number" placeholder="Amount">
+        <button type="submit">Submit</button>
+    </form>
+
+    <p>This is a school project demonstration only.</p>
+</body>
+</html>
